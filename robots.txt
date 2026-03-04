@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /bilgi-bankasi
+Disallow: /bilgi-bankasi.html
+Disallow: /blog/
+
+Sitemap: https://growxea.com/sitemap.xml

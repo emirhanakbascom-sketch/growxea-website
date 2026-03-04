@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilgi Bankası ve Sektörel İçgörüler | GrowXea</title>
+  <meta name="description" content="GrowXea Bilgi Bankası: E-ticaret yatırım stratejileri, Amazon iş modelleri, global pazarlar ve finansal büyüme üzerine derinlemesine analizler ve rehberler.">
+
+  <meta name="robots" content="noindex, nofollow">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+   
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#050A30',
+              gold: '#D2C1B6',
+              light: '#F8F9FA'
+            }
+          }
+        },
+      },
+    }
+  </script>
+
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+   
+  <style>
+    body { font-family: 'Manrope', sans-serif; }
+    
+    .shiny-cta {
+      position: relative;
+      overflow: hidden;
+      padding: 14px 28px;
+      border-radius: 9999px;
+      background: #050A30;
+      color: white;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    .shiny-cta:hover {
+      background: rgba(5, 10, 48, 0.9);
+      box-shadow: 0 10px 30px -10px rgba(5, 10, 48, 0.3);
+    }
+
+    .article-card {
+        transition: all 0.4s ease;
+    }
+    .article-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(5, 10, 48, 0.1);
+    }
+    .article-card:hover .article-img {
+        transform: scale(1.05);
+    }
+    .article-card:hover .read-more-link {
+        color: #D2C1B6;
+        padding-left: 5px;
+    }
+    
+    .category-badge {
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+
+    /* ── Header Scroll Efekti ── */
+    #navbar.scrolled {
+      background: rgba(255, 255, 255, 0.97) !important;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.03);
+      padding-top: 0.15rem;
+      padding-bottom: 0.15rem;
+    }
+
+    /* ── Logo netlik ── */
+    #navbar img,
+    footer img {
+      image-rendering: -webkit-optimize-contrast;
+      image-rendering: crisp-edges;
+    }
+
+    /* ── Footer link hover ── */
+    footer a {
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+    footer ul a:hover {
+      color: rgba(255,255,255,0.85) !important;
+    }
+  </style>
+</head>
+
+<body class="antialiased bg-brand-light text-brand-dark overflow-x-hidden font-sans flex flex-col min-h-screen">
+
+<main class="flex-grow max-w-[1600px] mx-auto w-full relative">
+
+  <!-- ════════════════════════════════════════════
+       HEADER — OPTİMİZE EDİLMİŞ
+  ════════════════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-6xl z-50 px-5 py-1 bg-white/85 backdrop-blur-xl rounded-2xl shadow-sm ring-1 ring-black/[0.04] transition-all duration-300 flex flex-col">
+     
+    <div class="flex justify-between items-center w-full">
+        <a href="index.html" class="flex items-center">
+            <img src="assets/growxealogo.png" alt="GrowXea Logo" class="h-20 md:h-24 w-auto object-contain">
+        </a>
+
+        <div class="hidden md:flex items-center gap-1 text-[13px] font-medium tracking-normal text-slate-500">
+            <a href="index.html" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Ana Sayfa</a>
+            <a href="services/index.html" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Hizmetler</a>
+            <a href="bilgi-bankasi.html" class="text-[#050A30] font-semibold px-3 py-1.5 rounded-lg">Bilgi Bankası</a>
+            <a href="index.html#yaklasim" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Yaklaşım</a>
+            <a href="index.html#referanslar" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Referanslar</a>
+            <a href="contact.html" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">İletişim</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <a href="contact.html" class="bg-[#050A30] text-white px-4 py-2 md:px-5 md:py-2 rounded-full text-[11px] md:text-xs font-semibold hover:bg-[#050A30]/90 transition-all duration-200 shadow-sm hover:shadow-md hover:shadow-[#050A30]/15 whitespace-nowrap">
+                Başvuru Yap
+            </a>
+
+            <button id="mobile-menu-btn" class="md:hidden w-9 h-9 flex items-center justify-center rounded-lg bg-neutral-100 text-[#050A30] hover:bg-neutral-200 transition-colors focus:outline-none">
+                <iconify-icon icon="lucide:menu" width="20" height="20" id="menu-icon"></iconify-icon>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-2 mt-4 pt-4 border-t border-neutral-100 animate-in fade-in slide-in-from-top-2 duration-200">
+        <a href="index.html" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Ana Sayfa</a>
+        <a href="services/index.html" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Hizmetler</a>
+        <a href="bilgi-bankasi.html" class="text-sm font-bold text-[#050A30] bg-[#050A30]/5 px-3 py-2 rounded-lg">Bilgi Bankası</a>
+        <a href="index.html#yaklasim" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Yaklaşım</a>
+        <a href="index.html#referanslar" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Referanslar</a>
+        <a href="contact.html" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">İletişim</a>
+    </div>
+  </nav>
+  <!-- ════════ HEADER SONU ════════ -->
+
+
+  <section class="pt-40 lg:pt-48 pb-20 px-6 lg:px-12 relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-gold/10 rounded-full blur-[100px] -z-10 translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute top-0 left-0 w-[400px] h-[400px] bg-brand-dark/5 rounded-full blur-[80px] -z-10 -translate-x-1/2"></div>
+
+    <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-dark/5 border border-brand-dark/10 text-[10px] font-bold uppercase tracking-widest text-brand-dark mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+            GrowXea Kütüphanesi
+        </div>
+        
+        <h1 class="text-4xl lg:text-6xl font-extrabold text-brand-dark mb-6 leading-[1.15]">
+            Stratejik Yatırımcılar İçin <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-dark via-slate-600 to-brand-gold">Derinlemesine İçgörüler</span>
+        </h1>
+        
+        <p class="text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed mb-10">
+            Global e-ticaret trendleri, finansal modellemeler ve büyüme stratejileri üzerine uzman ekibimiz tarafından hazırlanan teknik analizler.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-3">
+            <span class="px-4 py-2 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-600 cursor-pointer hover:border-brand-dark hover:text-brand-dark transition-colors">Tümü</span>
+            <span class="px-4 py-2 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-600 cursor-pointer hover:border-brand-dark hover:text-brand-dark transition-colors">Strateji & Yatırım</span>
+            <span class="px-4 py-2 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-600 cursor-pointer hover:border-brand-dark hover:text-brand-dark transition-colors">Finans & KPI</span>
+            <span class="px-4 py-2 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-600 cursor-pointer hover:border-brand-dark hover:text-brand-dark transition-colors">Global Pazarlar</span>
+        </div>
+    </div>
+  </section>
+
+  <section class="pb-32 px-6 lg:px-12">
+      <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col sm:flex-row items-center justify-between mb-10 gap-4 border-b border-slate-200 pb-4">
+              <h3 class="text-xl font-bold text-brand-dark">Yayındaki Makaleler</h3>
+              <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">GrowXea Insights</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              
+              <article class="article-card group flex flex-col bg-white border border-slate-100 rounded-3xl overflow-hidden h-full">
+                  <div class="h-56 overflow-hidden relative">
+                      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800&auto=format&fit=crop" class="article-img w-full h-full object-cover" alt="Yatırım Planı">
+                      <span class="category-badge absolute top-4 left-4 bg-white/90 text-brand-dark text-[10px] font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider shadow-sm">Planlama</span>
+                  </div>
+                  <div class="p-8 flex flex-col flex-grow">
+                      <h3 class="text-xl font-bold text-brand-dark mb-3 leading-snug">
+                          E-ticaret Yatırım Planı: Adım Adım Rehber
+                      </h3>
+                      <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-grow line-clamp-3">
+                          Şirket kurulumundan lansmana, sıfırdan zirveye giden yolda detaylı yatırım ve operasyon planının nasıl hazırlanacağına dair rehber.
+                      </p>
+                      <a href="blog/e-ticaret-yatirim-plani-adim-adim-rehber" class="read-more-link text-xs font-bold text-brand-dark flex items-center gap-1 transition-all uppercase tracking-wide">
+                          İncele <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                      </a>
+                  </div>
+              </article>
+
+              <article class="article-card group flex flex-col bg-white border border-slate-100 rounded-3xl overflow-hidden h-full">
+                  <div class="h-56 overflow-hidden relative">
+                      <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=800&auto=format&fit=crop" class="article-img w-full h-full object-cover" alt="Yatırım Danışmanı">
+                      <span class="category-badge absolute top-4 left-4 bg-white/90 text-brand-dark text-[10px] font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider shadow-sm">Rehber</span>
+                  </div>
+                  <div class="p-8 flex flex-col flex-grow">
+                      <h3 class="text-xl font-bold text-brand-dark mb-3 leading-snug">
+                          E-ticaret Yatırım Danışmanı Kimdir ve Ne Yapar?
+                      </h3>
+                      <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-grow line-clamp-3">
+                          Profesyonel danışmanlığın sermaye yönetimindeki kritik rolü, mentörlük hizmetleri ve e-ticaret danışmanı ile arasındaki farklar.
+                      </p>
+                      <a href="blog/e-ticaret-yatirim-danismani-kimdir-ve-ne-yapar" class="read-more-link text-xs font-bold text-brand-dark flex items-center gap-1 transition-all uppercase tracking-wide">
+                          İncele <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                      </a>
+                  </div>
+              </article>
+
+              <article class="article-card group flex flex-col bg-white border border-slate-100 rounded-3xl overflow-hidden h-full">
+                  <div class="h-56 overflow-hidden relative">
+                      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" class="article-img w-full h-full object-cover" alt="KPI ve Performans">
+                      <span class="category-badge absolute top-4 left-4 bg-white/90 text-brand-dark text-[10px] font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider shadow-sm">Finans & Analiz</span>
+                  </div>
+                  <div class="p-8 flex flex-col flex-grow">
+                      <h3 class="text-xl font-bold text-brand-dark mb-3 leading-snug">
+                          E-ticaret Yatırımında Bilinmesi Gereken 4 Temel Performans Göstergesi (KPI)
+                      </h3>
+                      <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-grow line-clamp-3">
+                          Yatırımın Getirisi (ROI), TACOS, IPI ve Dönüşüm Oranı gibi işletmenizin finansal durumunu ölçeklendirmenizi sağlayan hayati metrikler.
+                      </p>
+                      <a href="blog/e-ticaret-kpi-performans" class="read-more-link text-xs font-bold text-brand-dark flex items-center gap-1 transition-all uppercase tracking-wide">
+                          İncele <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                      </a>
+                  </div>
+              </article>
+
+          </div>
+          
+          <div class="mt-20 text-center">
+              <p class="text-slate-400 text-sm mb-4">Tüm makaleleri görüntülüyorsunuz. Yeni içerikler periyodik olarak eklenecektir.</p>
+          </div>
+      </div>
+  </section>
+  
+  <section class="bg-brand-dark py-24 relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-gold/10 rounded-full blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-white/5 rounded-full blur-[100px] pointer-events-none"></div>
+      
+      <div class="container mx-auto px-6 lg:px-12 relative z-10 text-center">
+          <h2 class="text-3xl lg:text-5xl text-white font-extrabold mb-6">
+              Bilgi, En Değerli Yatırımdır.
+          </h2>
+          <p class="text-slate-300 max-w-2xl mx-auto mb-10 text-lg leading-relaxed font-light">
+              GrowXea bültenine katılın, e-ticaret dünyasındaki stratejik fırsatları, pazar analizlerini ve yatırım ipuçlarını ilk siz öğrenin.
+          </p>
+          
+          <form class="max-w-lg mx-auto relative flex items-center">
+              <input type="email" placeholder="E-posta adresiniz" class="w-full bg-white/5 border border-white/10 rounded-full py-5 pl-8 pr-40 text-white placeholder:text-slate-500 focus:outline-none focus:border-brand-gold/50 focus:bg-white/10 transition-all backdrop-blur-sm">
+              <button type="submit" class="absolute right-2 top-2 bottom-2 bg-brand-gold hover:bg-[#c4b1a5] text-brand-dark font-bold px-8 rounded-full text-sm transition-all shadow-lg shadow-black/20">
+                  Abone Ol
+              </button>
+          </form>
+          <p class="text-slate-500 text-xs mt-4">*Spam yok, sadece değerli içgörüler.</p>
+      </div>
+  </section>
+
+</main>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER — OPTİMİZE EDİLMİŞ (index.html ile aynı tarz, koyu tema)
+════════════════════════════════════════════ -->
+<footer class="text-neutral-400 py-12 border-t border-white/[0.06] bg-[#050A30]">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="grid md:grid-cols-4 gap-12 text-sm">
+        <div class="col-span-1 md:col-span-2">
+           
+          <a href="index.html" class="inline-block mb-5">
+             <img src="assets/growxealogonew.png" alt="GrowXea" class="h-20 md:h-24 w-auto object-contain brightness-110">
+          </a>
+
+          <p class="text-[13px] leading-relaxed max-w-xs mb-5 text-neutral-500">
+            E-ticaret yatırımlarını planlama, sermaye yönetimi ve
+            ölçeklenebilir iş modelleri çerçevesinde ele alan stratejik
+            danışmanlık.
+          </p>
+          
+          <div class="flex gap-3">
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:linkedin" width="15" height="15"></iconify-icon>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:twitter" width="15" height="15"></iconify-icon>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:instagram" width="15" height="15"></iconify-icon>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-white text-xs font-semibold uppercase tracking-widest mb-4">Keşfet</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="index.html" class="hover:text-white transition-colors">Ana Sayfa</a></li>
+            <li><a href="services/index.html" class="hover:text-white transition-colors">Hizmetler</a></li>
+            <li><a href="bilgi-bankasi.html" class="hover:text-white transition-colors">Bilgi Bankası</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white text-xs font-semibold uppercase tracking-widest mb-4">Yasal</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#" class="hover:text-white transition-colors">Gizlilik Politikası</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Kullanım Koşulları</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">KVKK Aydınlatma</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/[0.06] mt-10 pt-6 text-center text-[11px] text-neutral-600">
+          <p>&copy; 2026 GrowXea. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+</footer>
+<!-- ════════ FOOTER SONU ════════ -->
+
+<script>
+    // ── Navbar Scroll Efekti ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobil Menü Mantığı
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const icon = document.getElementById('menu-icon');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+        
+      if (menu.classList.contains('hidden')) {
+        icon.setAttribute('icon', 'lucide:menu');
+      } else {
+        icon.setAttribute('icon', 'lucide:x');
+      }
+    });
+</script>
+
+</body>
+</html>
