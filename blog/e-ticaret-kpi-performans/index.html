@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="../../assets/growxfavicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="E-ticaret yatırımında kâr sağlamak için takip edilmesi gereken ROI, TACOS, IPI ve Session Percentage gibi 4 temel KPI metriği ve performans analizi.">
+  <title>E-ticaret Yatırımında Bilinmesi Gereken 4 Temel Performans Göstergesi (KPI) | GrowXea Blog</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://growxea.com/blog/e-ticaret-kpi-performans/">
+  <meta property="og:title" content="E-ticaret Yatırımında Bilinmesi Gereken 4 Temel Performans Göstergesi (KPI) | GrowXea Blog">
+  <meta property="og:description" content="E-ticaret yatırımında kâr sağlamak için takip edilmesi gereken ROI, TACOS, IPI ve Session Percentage gibi 4 temel KPI metriği ve performans analizi.">
+  <meta property="og:image" content="https://growxea.com/assets/growxealogo.png">
+  <meta property="og:url" content="https://growxea.com/blog/e-ticaret-kpi-performans/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Manrope', 'sans-serif'] },
+          typography: {
+            DEFAULT: { 
+              css: { 
+                color: '#475569', 
+                h2: { color: '#050A30', marginTop: '2.5em', marginBottom: '1em', fontWeight: '700', fontSize: '1.5rem', letterSpacing: '-0.025em' }, 
+                h3: { color: '#050A30', marginTop: '2em', fontWeight: '600', fontSize: '1.25rem' }, 
+                strong: { color: '#050A30', fontWeight: '600' }, 
+                li: { marginTop: '0.25em', marginBottom: '0.25em' }, 
+                p: { lineHeight: '1.8', marginBottom: '1.75em', fontSize: '1rem', fontWeight: '400' } 
+              } 
+            },
+          },
+        },
+      }
+    }
+  </script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/main.css">
+  
+  <style>
+    body { font-family: 'Manrope', sans-serif; background-color: #ffffff; }
+
+    /* ── Header Scroll Efekti ── */
+    #navbar.scrolled {
+      background: rgba(255, 255, 255, 0.97) !important;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.03);
+      padding-top: 0.15rem;
+      padding-bottom: 0.15rem;
+    }
+
+    /* ── Logo netlik ── */
+    #navbar img,
+    footer img {
+      image-rendering: -webkit-optimize-contrast;
+      image-rendering: crisp-edges;
+    }
+
+    /* ── Footer link hover ── */
+    footer a {
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+    footer ul a:hover {
+      color: rgba(255,255,255,0.85) !important;
+    }
+  </style>
+</head>
+
+<body class="antialiased text-[#050A30] font-sans flex flex-col min-h-screen selection:bg-[#D2C1B6] selection:text-[#050A30]">
+
+<main class="flex-grow max-w-[1600px] mx-auto w-full relative">
+  
+  <!-- ════════════════════════════════════════════
+       HEADER — OPTİMİZE EDİLMİŞ
+  ════════════════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-6xl z-50 px-6 py-3.5 bg-white/85 backdrop-blur-xl rounded-xl shadow-sm ring-1 ring-black/[0.04] transition-all duration-300 flex flex-col">
+     
+    <div class="flex justify-between items-center w-full">
+        <a href="../" class="flex items-center">
+            <img src="../../assets/growxea-header-logo.svg" alt="GrowXea Logo" class="h-6 sm:h-7 md:h-8 w-auto object-contain">
+        </a>
+
+        <div class="hidden md:flex items-center gap-1 text-[13px] font-medium tracking-normal text-slate-500">
+            <a href="../" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Ana Sayfa</a>
+            <a href="../services" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Hizmetler</a>
+            <a href="../bilgi-bankasi" class="text-[#050A30] font-semibold px-3 py-1.5 rounded-lg">Bilgi Bankası</a>
+            <a href="../#hakkimizda" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Yaklaşım</a>
+            <a href="../#referanslar" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">Referanslar</a>
+            <a href="../contact" class="hover:text-[#050A30] hover:bg-black/[0.03] px-3 py-1.5 rounded-lg transition-all duration-200">İletişim</a>
+        </div>
+
+        <div class="flex items-center gap-2 md:gap-3">
+            <a href="../contact" class="px-4 py-2 md:px-5 md:py-2 rounded-lg border border-neutral-200 bg-white text-[#050A30] text-[11px] md:text-xs font-semibold hover:border-neutral-300 hover:shadow-sm transition-all duration-200 whitespace-nowrap flex items-center gap-1.5">
+                <iconify-icon icon="lucide:calendar-check" width="14" height="14"></iconify-icon>
+                Strateji Görüşmesi İsteyin
+            </a>
+            <a href="https://wa.me/905302875044?text=Merhaba" target="_blank" rel="noopener noreferrer" class="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-lg border border-[#25D366]/30 bg-[#25D366]/10 text-[#25D366] hover:border-[#25D366]/60 hover:bg-[#25D366]/20 transition-all duration-200">
+                <iconify-icon icon="simple-icons:whatsapp" width="18" height="18"></iconify-icon>
+            </a>
+
+            <button id="mobile-menu-btn" class="md:hidden w-9 h-9 flex items-center justify-center rounded-lg bg-neutral-100 text-[#050A30] hover:bg-neutral-200 transition-colors focus:outline-none">
+                <iconify-icon icon="lucide:menu" width="20" height="20" id="menu-icon"></iconify-icon>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-2 mt-4 pt-4 border-t border-neutral-100 animate-in fade-in slide-in-from-top-2 duration-200">
+        <a href="../" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Ana Sayfa</a>
+        <a href="../services" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Hizmetler</a>
+        <a href="../bilgi-bankasi" class="text-sm font-bold text-[#050A30] bg-[#050A30]/5 px-3 py-2 rounded-lg">Bilgi Bankası</a>
+        <a href="../#hakkimizda" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Yaklaşım</a>
+        <a href="../#referanslar" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">Referanslar</a>
+        <a href="../contact" class="text-sm font-medium text-slate-600 hover:text-[#050A30] py-2 px-2 hover:bg-neutral-50 rounded-lg transition-colors">İletişim</a>
+    </div>
+  </nav>
+  <!-- ════════ HEADER SONU ════════ -->
+
+
+  <article class="pt-40 lg:pt-48 pb-24 px-6 lg:px-12 relative">
+    <div class="max-w-[720px] mx-auto">
+        
+        <div class="flex items-center justify-center gap-2 text-[11px] font-semibold text-slate-400 mb-8 tracking-widest uppercase">
+            <a href="../bilgi-bankasi" class="hover:text-[#050A30] transition-colors">Finans & Analiz</a>
+            <span class="w-1 h-1 rounded-full bg-slate-300 mx-2"></span>
+            <span>5 Dakika Okuma</span>
+        </div>
+
+        <h1 class="text-3xl lg:text-[2.5rem] font-bold text-[#050A30] mb-12 leading-[1.2] text-center tracking-tight">
+            E-ticaret Yatırımında Bilinmesi Gereken 4 Temel Performans Göstergesi (KPI)
+        </h1>
+
+        <div class="rounded-2xl overflow-hidden mb-16 ring-1 ring-slate-100">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2000&auto=format&fit=crop" alt="E-ticaret KPI Performans Göstergeleri" class="w-full h-[350px] md:h-[450px] object-cover">
+        </div>
+
+        <div class="prose prose-slate mx-auto text-justify text-slate-600">
+            
+            <p>
+                Performans göstergeleri diğer adı ile KPI e-ticaret yatırımında kâr sağlanması için takip edilmesi gereken önemli metriklerdir. KPI açılımı Key Performance Indicator olarak geçer. Adından da anlaşılacağı üzere, bu metrikler stratejik kararlarınızı daha doğru vermeniz için size öngörülebilir bir başarı haritası sunar. Her biri satış, finansal performans, pazarlama performansı, müşteri deneyimi gibi alanlara odaklanarak takip eden KPI'lar kendi içlerinde e-ticaret platformunun sunduğu B2C ya da B2B hizmet tipine göre çeşitlilik gösterebilir.
+            </p>
+            
+            <p>
+                E-ticarette kullanılan temel KPI'ları tanımak, diğer platformlardaki KPI'ların işleyişini de anlamaya yardımcı olur. Genellikle isimlendirmelerde farklılık söz konusu olsa da takip performans göstergelerini okumayı öğrendikten sonra tüm KPI'ların mantığını kolaylıkla çözebilirsiniz. KPI okumak, e-ticaret yatırım stratejisinde alınan yanlış kararlardan çabuk vazgeçmeyi ve doğru kararların çabuk verilmesinde kolaylık sağlar. Bu yazıda sizler için e-ticaret yatırımı yapmak isteyenlerin mutlaka bilmesi gereken 4 temel KPI metriğinden bahsettik.
+            </p>
+
+            <h2>ROI (Return on Investment)</h2>
+            <p>
+                ROI açılımı Return on Investment olarak geçen Türkçe yatırım getirisi anlamına gelen ana metriklerden bir tanesidir. ROI ile yatırımın kârlılığı okunabilir. Çok fazla derin bir analize girmeden, yüzde olarak ifade edilen ROI değerleri yatırımlar arasında kolaylıkla karşılaştırma yapılmasına yardımcı olur. Bir yatırımın maliyetine göre ne ölçüde kâr veya zarar ürettiğini ölçer. ROI oranının verdiği yüzdelik, yatırımın ürettiği kârın maliyetine göre ölçülmüş değeri ifade eder.
+            </p>
+            <p>
+                ROI hesaplaması yatırımın mevcut değerinden yatırım maliyetinin çıkartılıp, yatırım maliyetine bölünmesi ile yapılır. Yatırımın mevcut değeri, belli bir andaki mâli değeridir. Yatırım maliyeti ise tüm gider ve harcamaların dahil edilerek yatırımın ne kadar fiyat karşılığında satın alındığıdır. Bu formül, direkt olarak yatırımın getirisini %'delik oranlarla ortaya koyar. Yorumlanması diğer metriklere göre daha kolay ve kârlılığı en net gösteren metriktir.
+            </p>
+
+            <h2>TACOS (Total Advertising Cost of Sales)</h2>
+            <p>
+                TACOS, toplam reklam satış maliyetini gösteren Amazon'daki önemli metriklerdendir. Amazon'un kullanıcılarının e-ticarette büyüme kat etmesi için belirlediği metrik, diğer e-ticaret platformlarında da benzer mantıkla çalışır. TACOS, ürünün Amazon'daki toplam satışı oranına göre toplam reklam maliyetini ölçümler. Bu sayede reklamlardan satışa dönen organik eylemleri takip edebilirsiniz. TACOS, reklam çalışmalarının genel satış performansını ne derece etkilediğini gösterir. Toplam reklam maliyetinin toplam satışa bölümünün 100 ile çarpılmasıyla hesaplanır.
+            </p>
+            <p>
+                Toplam reklam maliyeti, reklam kampanyalarına yapılan tüm harcamaları kapsar. TACOS yüzdesinin işletmenize kâr sağlayacak sabit bir oranda seyretmesi önemlidir. Bu oranın yüzdesinin artması sektöre ve ürün segmentine göre farklılık gösterebilir. Harcamaların yüksek olmasına karşın satış oranları düşük ise TACOS verilerinin iyi analiz edilerek reklam kampanyalarında veya ürün seçiminde yeni bir yol izlenebilir. TACOS hedefi kârlılık göz önünde bulundurularak belirlenmelidir.
+            </p>
+
+            <h2>IPI (Inventory Performance Index)</h2>
+            <p>
+                IPI, Türkçe karşılığı envanter performans endeksi olarak karşımıza çıkan metrik, Amazon'daki FBA hizmetini tercih eden kullanıcıların envanterini verimli yönetimini ölçeklendirir. Ölçek 0 ilâ 1000 puan arasında sınırlandırılır. IPI puanının yüksekliği, envanter performansının yüksekliğini gösterir. IPI puanının yüksek olmasının sağlanması mahsur kalan, askıya alınan envanter listelerinin düzeltilmesine, yüksek satan ürünlerin stoklanmasına bağlıdır.
+            </p>
+            <p>
+                IPI kontrolü ile fazla stoklama yaparak gereksiz harcama yapılmasının önüne geçilebilir. IPI puanının 350'nin üzerinde olması iyi bir performans gösterdiği anlamına gelir. Özellikle puanın 550'lerde seyretmesi için satış oranı ile stok oranının dengelenmesi gerekir. Stokların 30 ilâ 60 günlük bir zaman diliminde muhafaza edilmesi IPI puanının yükseltilmesine yardımcı olur.
+            </p>
+
+            <h2>Session Percentage</h2>
+            <p>
+                Session percentage Türkçe anlamıyla dönüşüm oranı, mağazanızı ziyaret eden her 100 kişiden kaçının satın alım yaptığı oranını verir. Bu oran 100 kişi başına hesaplama yaparak site trafiğiniz ile satışlarınız arasındaki ilişkiyi tespit etmenizi sağlar. Mağazanız çok ziyaret alıyor ancak satış olmuyorsa burada ziyaretlerin satışa dönmesi için farklı stratejiler belirlemeniz gerekebilir. Genellikle session percentage oranının %10'un üzerinde seyretmesi önem taşır.
+            </p>
+
+            <div class="pl-6 border-l-2 border-[#D2C1B6] my-12 py-2">
+                <h4 class="text-[#050A30] font-bold mt-0 text-lg mb-2">Verilerle Büyümeye Hazır Mısınız?</h4>
+                <p class="mb-0 text-[0.95rem] leading-relaxed">
+                    E-ticaret yatırımında kârlı bir yolculuk için KPI metriklerinin analizleri doğrultusunda değişkenliklere karşı hızlı rol alınması gerekir. GrowXea, danışanlarına sunduğu e-ticaret yatırım danışmanlığı hizmetlerinden siz de faydalanarak hemen işletmenizin metriklerine göre doğru kararlar vermeye başlayabilirsiniz.
+                </p>
+            </div>
+
+            <div class="mt-16 pt-8 border-t border-slate-100">
+                <h3 class="mt-0 text-[1.1rem]">Faydalanılan Kaynaklar</h3>
+                <ul class="text-[0.9rem]">
+                    <li>
+                        <a href="https://www-giosg-com.translate.goog/blog/kpis-ecommerce?_x_tr_sl=en&_x_tr_tl=tr&_x_tr_hl=tr&_x_tr_pto=wa" target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            Giosg - E-Commerce KPIs (Türkçe Çeviri)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.investopedia.com/terms/r/returnoninvestment.asp#:~:text=Return%20on%20investment%20(ROI)%20is%20calculated%20by%20dividing%20the%20profit,when%20expressed%20as%20a%20percentage." target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            Investopedia - Return on Investment (ROI)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.bluewheelmedia.com/blog/amazon-tacos-and-acos#" target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            Blue Wheel Media - Amazon TACOS and ACOS
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            Google Gemini Analiz Aracı
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://spctek.com/7-strategies-to-improve-your-amazon-inventory-performance-index-ipi/" target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            SPC Tek - Strategies to Improve Amazon IPI
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.webretailer.com/amazon/amazon-seller-central-reports/" target="_blank" rel="noopener noreferrer" class="hover:text-[#D2C1B6] transition-colors font-medium">
+                            Web Retailer - Amazon Seller Central Reports
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-16 text-center">
+            <a href="../contact" class="inline-flex items-center justify-center bg-transparent border border-[#050A30] text-[#050A30] px-8 py-3.5 rounded-full text-sm font-semibold hover:bg-[#050A30] hover:text-white transition-all duration-300">
+                İşletmenizin Metriklerini Birlikte İnceleyelim
+            </a>
+        </div>
+    </div>
+  </article>
+</main>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER — OPTİMİZE EDİLMİŞ (index.html ile aynı tarz, koyu tema)
+════════════════════════════════════════════ -->
+<footer class="text-neutral-400 py-12 border-t border-white/[0.06] bg-[#050A30]">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="grid md:grid-cols-4 gap-12 text-sm">
+        <div class="col-span-1 md:col-span-2">
+           
+          <a href="../" class="inline-block mb-4">
+             <img src="../../assets/growxea-footer-logo-white.svg" alt="GrowXea" class="h-8 sm:h-9 md:h-10 w-auto">
+          </a>
+
+          <p class="text-sm leading-relaxed max-w-xs mb-5 text-neutral-500">
+            E-ticaret alanında strateji, sermaye ve süreç yönetimi odaklı yatırım danışmanlık ofisi.
+          </p>
+
+          <div class="flex gap-3">
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:linkedin" width="15" height="15"></iconify-icon>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:instagram" width="15" height="15"></iconify-icon>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg border border-white/[0.08] flex items-center justify-center hover:border-white/20 hover:text-white transition-all duration-200">
+              <iconify-icon icon="lucide:twitter" width="15" height="15"></iconify-icon>
+            </a>
+            <a href="https://chat.whatsapp.com/FJQAuhEaPAr6pVQjZetxP6?mode=gi_t" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg border border-[#25D366]/30 bg-[#25D366]/10 flex items-center justify-center hover:border-[#25D366]/60 hover:bg-[#25D366]/20 hover:text-[#25D366] transition-all duration-200 text-[#25D366]">
+              <iconify-icon icon="simple-icons:whatsapp" width="15" height="15"></iconify-icon>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-white text-xs font-semibold uppercase tracking-widest mb-4">Hizmetler</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="../services" class="hover:text-white transition-colors">Hesap & Sermaye Yönetimi</a></li>
+            <li><a href="../services" class="hover:text-white transition-colors">Birebir Mentorluk</a></li>
+            <li><a href="../services" class="hover:text-white transition-colors">Şirket Kurulumu</a></li>
+            <li><a href="../services" class="hover:text-white transition-colors">Amazon Eğitimi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white text-xs font-semibold uppercase tracking-widest mb-4">İletişim</h4>
+          <ul class="space-y-3 text-xs">
+            <li class="flex items-center gap-2">
+              <iconify-icon icon="lucide:phone" width="14" height="14" class="text-neutral-500"></iconify-icon>
+              <a href="tel:+905302875044" class="hover:text-white transition-colors">+90 530 287 50 44</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <iconify-icon icon="lucide:mail" width="14" height="14" class="text-neutral-500"></iconify-icon>
+              <a href="mailto:info@growxea.com" class="hover:text-white transition-colors">info@growxea.com</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <iconify-icon icon="simple-icons:whatsapp" width="14" height="14" class="text-[#25D366]"></iconify-icon>
+              <a href="https://wa.me/905302875044?text=Merhaba" target="_blank" rel="noopener noreferrer" class="text-[#25D366] hover:text-[#1fb855] font-medium transition-colors">WhatsApp'tan Yaz</a>
+            </li>
+            <li class="flex items-start gap-2 pt-1">
+              <iconify-icon icon="lucide:map-pin" width="14" height="14" class="text-neutral-500 mt-0.5"></iconify-icon>
+              <span>İstanbul, Türkiye</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/[0.06] mt-10 pt-6">
+            <div class="flex items-center gap-3 mb-6 bg-white/[0.03] border border-white/[0.06] rounded-xl px-4 py-3 w-fit">
+              <img src="../../assets/dpt-logo-new-3325f10f-0934-49bf-947a-6b7649d4e810.png" alt="Dijitalpark Teknokent" class="h-10 w-auto object-contain brightness-110">
+              <p class="text-[11px] text-neutral-500 leading-relaxed max-w-md">
+                T.C. Sanayi ve Teknoloji Bakanlığı'nın Teknoloji Geliştirme Bölgeleri kapsamında, Dijitalpark Teknokent ekosisteminde yer alan resmi bir şirket olarak global standartlarda hizmet vermektedir.
+              </p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-[11px] text-neutral-600">
+          <p>&copy; 2026 GrowXea. Tüm hakları saklıdır. · Powered by Toganworks</p>
+          <div class="flex gap-4 mt-4 md:mt-0">
+              <a href="#" class="hover:text-neutral-400">Gizlilik Politikası</a>
+              <a href="#" class="hover:text-neutral-400">Kullanım Koşulları</a>
+          </div>
+      </div>
+    </div>
+</footer>
+<!-- ════════ FOOTER SONU ════════ -->
+
+<script>
+    // ── Navbar Scroll Efekti ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const icon = document.getElementById('menu-icon');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+        
+      if (menu.classList.contains('hidden')) {
+        icon.setAttribute('icon', 'lucide:menu');
+      } else {
+        icon.setAttribute('icon', 'lucide:x');
+      }
+    });
+</script>
+
+    <!-- Fixed WhatsApp Button -->
+    <a href="https://wa.me/905302875044?text=Merhaba" target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 flex items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/30 hover:bg-[#1fb855] hover:scale-110 transition-all duration-300 hover:shadow-xl hover:shadow-[#25D366]/40"
+       aria-label="WhatsApp ile iletişime geç">
+      <iconify-icon icon="simple-icons:whatsapp" width="28" height="28"></iconify-icon>
+    </a>
+
+</body>
+</html>

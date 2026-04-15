@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://growxea.com/sitemap.xml
